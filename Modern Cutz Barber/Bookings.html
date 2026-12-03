@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<htm>
+    <!--Linking-->
+    <head>
+        <link href="index.css" rel="stylesheet" type="text/css">
+        <script src="javasricpt.js" type="text/javascript"></script>
+<title>Modern Cutz Barber</title>
+
+    </head>
+    
+    
+<body>
+
+    <!--Header-->
+<div id="" align ="center">
+<a href="index.html">Home</a>| <a href="About Us.html">About Us</a>| <a href="Contact Us.html">Contact Us</a>|<a href="Products.html">Products</a>| <a href="Bookings.html">Bookings</a>
+<div id="" align="center"></div>
+
+<!--Background Picture-->
+<img src="FB_IMG_1690790259350.jpg" alt="Logo" height="150px" width="150px">
+<h1 style="font-family: Georgia, 'Times New Roman', Times, serif; color: blue;" > Welcome To Modern Cuts Barber</h1>
+</div>
+
+
+<section>
+<fieldset>
+    <legend>Booking Form</legend>
+
+    <!--Call The Function-->
+    <form name="lasoul" onsubmit="return validation()"> 
+        
+<h3 style="font-family: cursive ;"> Please Fill In The Booking Form Below:</h3>
+<label for="Firstname">First Name: </label><input type="text"
+name="Firstname"><input type="submit" value="Submit Booking"><br>
+<label for="Gender">Gender: </label>Male<input type="radio" name="Gender" 
+id="Male">Female<input type="radio" name="Gender" id="Female" ><br>
+<p id="result"> Gender of selected radio buttons:</p>
+
+<label for="Haircuts">Haircuts:</label>With Dye<input type="checkbox"
+name="Haircuts" id="Fade">Without Dye<input type="checkbox" name="Haircuts"
+id="Tapper"><br><br>
+<label for="Favourite Hair Cut">Favourite Hair Cut</label>
+<select>
+<option>Select Hair Cut:</option>
+<option>Low Fade</option>
+<option>Tapper</option>
+<option>Brush Cut</option>
+<option>3 Step Fade</option>
+<option>Fade With Line</option>
+<option>Other</option>
+
+</select>
+
+<br><br>
+<label for="comments">Comments:</label><br>
+<textarea cols="20" maxlength="300" rows="5" placeholder="Type Here....."></textarea><br>
+
+
+<div id="Clear">
+<input type="reset" value="Clear form"> 
+
+
+
+</div>
+
+
+
+
+
+
+
+
+    </form>
+    
+<!--Internal Javascript For A Parameterzied Constructor For Radio Input Button-->
+    <script>
+        let radioBtns = document.querySelectorAll("input[name ='Gender']");
+        let result = document.getElementById("result");
+    
+    let lasoulSelected = () =>{
+        let selected = document.getElementById
+        ("input[name ='Gender']:");
+        result.textContent = 'Gender of selected radio buttons: @{selected}';
+    
+        
+    }
+    
+        radioBtns.forEach(radioBtn=>{
+            radioBtn.addEventListener("change", lasoulSelected);
+        });
+    
+        lasoulSelected();
+    </script>
+</fieldset>
+
+
+
+
+</section>
+
+<!--Internal CSS-->
+
+<style>
+body {
+    background: url(FB_IMG_1690790243391.jpg)no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+    
+
+    
+</style>
+
+
+<!--Internal Javascript For Validation-->
+<script>
+    var Firstname=document.forms['lasoul']['Firstname'];
+    
+
+    function validation()
+    {
+        if (Firstname.value=='')
+        {
+            alert("Bookings Must Be Filled...!!!");
+            return false;
+        }
+        alert("Bookings Submitted...!!!")
+        return true;
+    }
+</script>
+
+
+
+
+
+
+
+<!--Footer-->
+<div id="" align ="center">
+    <a href="index.html">Home</a>| <a href="About Us.html">About Us</a>| <a href="Contact Us.html">Contact Us</a>|<a href="Products.html">Products</a>| <a href="Bookings.html">Bookings</a>
+    
+    </div>
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</htm>
